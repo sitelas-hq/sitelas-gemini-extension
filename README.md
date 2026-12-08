@@ -8,17 +8,17 @@ site, review it on a preview link, publish it on your own address.
 gemini extensions install https://github.com/sitelas-hq/sitelas-gemini-extension
 ```
 
-Then ask, for example:
-
-> Make a one-page site for Rosa's Bakery in Austin, warm and hand-made, with opening hours Tue–Sun 7–3 and a contact form.
-
-Then sign in to Sitelas (free) once. Inside Gemini CLI, type:
+Sign in to Sitelas (free) once. Start `gemini`, then type:
 
 ```
 /mcp auth sitelas
 ```
 
 Your browser opens the Sitelas sign-in; approve access and go back to the terminal. Until you do, `/mcp` lists sitelas as disconnected, which is expected.
+
+Then ask Gemini, for example:
+
+> Make a one-page site for Rosa's Bakery in Austin, warm and hand-made, with opening hours Tue–Sun 7–3 and a contact form.
 
 ## What it can do
 
