@@ -1,0 +1,11 @@
+{
+  "name": "sitelas",
+  "version": "1.0.0",
+  "description": "Build, edit and publish real websites from Gemini CLI: pick a template, change copy, pages, images and SEO, read form leads.",
+  "mcpServers": {
+    "sitelas": {
+      "httpUrl": "https://sitelas.com/api/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
