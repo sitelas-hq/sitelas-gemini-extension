@@ -12,7 +12,13 @@ Then ask, for example:
 
 > Make a one-page site for Rosa's Bakery in Austin, warm and hand-made, with opening hours Tue–Sun 7–3 and a contact form.
 
-The first Sitelas request opens your browser to sign in to Sitelas (free).
+Then sign in to Sitelas (free) once. Inside Gemini CLI, type:
+
+```
+/mcp auth sitelas
+```
+
+Your browser opens the Sitelas sign-in; approve access and go back to the terminal. Until you do, `/mcp` lists sitelas as disconnected, which is expected.
 
 ## What it can do
 
